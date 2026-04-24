@@ -1,0 +1,10 @@
+/* ===== APP BASE ===== */
+.app {
+  min-height: 100vh;
+  background: var(--bg-primary);
+  transition: background var(--transition), color var(--transition);
+}
+
+main {
+  padding-top: var(--nav-height);
+}
